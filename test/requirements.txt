@@ -1,0 +1,3 @@
+faiss-gpu-cu12
+scikit-learn
+cuvs-cu12
